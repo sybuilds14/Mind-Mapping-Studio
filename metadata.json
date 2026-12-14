@@ -1,0 +1,6 @@
+{
+  "name": "Mind Mapping Studio",
+  "description": "An interactive browser-based visual mind mapping workspace with draggable nodes, dynamic SVG connections, starter templates, undo/redo history, and local storage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
